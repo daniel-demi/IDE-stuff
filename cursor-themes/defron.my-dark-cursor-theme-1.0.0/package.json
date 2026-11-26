@@ -1,7 +1,7 @@
 {
 	"name": "my-dark-cursor-theme",
-	"displayName": "My Dark Cursor Theme",
-	"description": "Cursor Dark with pitch-black walls and a green caret.",
+	"displayName": "My Cursor Dark Legacy",
+	"description": "Legacy Cursor Dark snapshot with pitch-black walls and a green caret.",
 	"publisher": "defron",
 	"version": "1.0.0",
 	"engines": {
@@ -13,7 +13,7 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "My Dark Cursor Theme",
+				"label": "My Cursor Dark Legacy",
 				"uiTheme": "vs-dark",
 				"path": "./themes/My Dark Cursor Theme-color-theme.json"
 			}

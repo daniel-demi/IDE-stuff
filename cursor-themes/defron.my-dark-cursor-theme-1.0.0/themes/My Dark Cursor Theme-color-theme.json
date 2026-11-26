@@ -1,6 +1,6 @@
 {
 	"$schema": "vscode://schemas/color-theme",
-	"name": "My Dark Cursor Theme",
+	"name": "My Cursor Dark Legacy",
 	"type": "dark",
 	"include": "./cursor-dark-base.json",
 	"colors": {

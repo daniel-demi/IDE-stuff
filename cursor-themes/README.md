@@ -8,7 +8,8 @@ Local color themes. They are folders, not marketplace installs.
 | `defron.my-dark-2026-1.0.0` | **My Dark 2026** | Dark 2026 Green syntax and green accents, same black walls, same status bar and cursor as My Dark+ Black |
 | `defron.my-one-dark-2026-1.0.0` | **My One Dark 2026** | One Dark 2026 Pro syntax, same black walls, same status bar and cursor as My Dark+ Black |
 | `defron.my-dark-monokai-1.0.0` | **My Dark Monokai** | Dark 2026 Monokai syntax, same black walls, same status bar and cursor as My Dark+ Black |
-| `defron.my-dark-cursor-theme-1.0.0` | **My Dark Cursor Theme** | Cursor Dark syntax and accents, pitch-black walls, caret `#9fcb80` |
+| `defron.my-dark-cursor-theme-1.0.0` | **My Cursor Dark Legacy** | Legacy Cursor Dark syntax and accents, pitch-black walls, caret `#9fcb80` |
+| `defron.cursor-dark-oled-1.0.0` | **Cursor Dark Oled** | Current Cursor Dark syntax and colors with pitch-black OLED backgrounds |
 | `defron.my-dark-pirokai-1.0.0` | **My Dark Pirokai** | Monokai Pirokai Beach Sunset syntax, buttons, and accents, Cursor Dark walls and Dark+ borders |
 | `defron.my-pirokai-1.0.0` | **My Pirokai Oled** | Monokai Pirokai Beach Sunset syntax, pitch-black walls, green caret, and Dark+ borders |
 | `defron.my-light-pirokai-1.0.0` | **My Light Pirokai** | Same Beach Sunset hues, darkened for a light page. Quiet Light walls, My Light+ status bar |
@@ -32,6 +33,7 @@ cp -R defron.my-dark-2026-1.0.0 "$HOME/.cursor/extensions/"
 cp -R defron.my-one-dark-2026-1.0.0 "$HOME/.cursor/extensions/"
 cp -R defron.my-dark-monokai-1.0.0 "$HOME/.cursor/extensions/"
 cp -R defron.my-dark-cursor-theme-1.0.0 "$HOME/.cursor/extensions/"
+cp -R defron.cursor-dark-oled-1.0.0 "$HOME/.cursor/extensions/"
 cp -R defron.my-dark-pirokai-1.0.0 "$HOME/.cursor/extensions/"
 cp -R defron.my-pirokai-1.0.0 "$HOME/.cursor/extensions/"
 cp -R defron.my-light-pirokai-1.0.0 "$HOME/.cursor/extensions/"
@@ -46,6 +48,7 @@ cp -R defron.my-dark-2026-1.0.0 ~/.cursor/extensions/
 cp -R defron.my-one-dark-2026-1.0.0 ~/.cursor/extensions/
 cp -R defron.my-dark-monokai-1.0.0 ~/.cursor/extensions/
 cp -R defron.my-dark-cursor-theme-1.0.0 ~/.cursor/extensions/
+cp -R defron.cursor-dark-oled-1.0.0 ~/.cursor/extensions/
 cp -R defron.my-dark-pirokai-1.0.0 ~/.cursor/extensions/
 cp -R defron.my-pirokai-1.0.0 ~/.cursor/extensions/
 cp -R defron.my-light-pirokai-1.0.0 ~/.cursor/extensions/
@@ -64,6 +67,7 @@ cp -R defron.my-dark-2026-1.0.0 "$HOME/.vscode/extensions/"
 cp -R defron.my-one-dark-2026-1.0.0 "$HOME/.vscode/extensions/"
 cp -R defron.my-dark-monokai-1.0.0 "$HOME/.vscode/extensions/"
 cp -R defron.my-dark-cursor-theme-1.0.0 "$HOME/.vscode/extensions/"
+cp -R defron.cursor-dark-oled-1.0.0 "$HOME/.vscode/extensions/"
 cp -R defron.my-dark-pirokai-1.0.0 "$HOME/.vscode/extensions/"
 cp -R defron.my-pirokai-1.0.0 "$HOME/.vscode/extensions/"
 cp -R defron.my-light-pirokai-1.0.0 "$HOME/.vscode/extensions/"
@@ -78,6 +82,7 @@ cp -R defron.my-dark-2026-1.0.0 ~/.vscode/extensions/
 cp -R defron.my-one-dark-2026-1.0.0 ~/.vscode/extensions/
 cp -R defron.my-dark-monokai-1.0.0 ~/.vscode/extensions/
 cp -R defron.my-dark-cursor-theme-1.0.0 ~/.vscode/extensions/
+cp -R defron.cursor-dark-oled-1.0.0 ~/.vscode/extensions/
 cp -R defron.my-dark-pirokai-1.0.0 ~/.vscode/extensions/
 cp -R defron.my-pirokai-1.0.0 ~/.vscode/extensions/
 cp -R defron.my-light-pirokai-1.0.0 ~/.vscode/extensions/
@@ -99,7 +104,7 @@ If a folder with the same name is already there, replace it. Do not nest one cop
 Then:
 
 1. Reload the window: **Ctrl+Shift+P** (macOS **Cmd+Shift+P**) → **Developer: Reload Window**
-2. **Ctrl+K Ctrl+T** (macOS **Cmd+K Cmd+T**) → pick **My Dark+ Black**, **My Dark 2026**, **My One Dark 2026**, **My Dark Monokai**, **My Dark Cursor Theme**, **My Dark Pirokai**, **My Pirokai Oled**, **My Light Pirokai**, **My Atom One Light**, **My Light 2026 Dimmed**, **My Light+**, or **My Light 2026**
+2. **Ctrl+K Ctrl+T** (macOS **Cmd+K Cmd+T**) → pick **My Dark+ Black**, **My Dark 2026**, **My One Dark 2026**, **My Dark Monokai**, **My Cursor Dark Legacy**, **Cursor Dark Oled**, **My Dark Pirokai**, **My Pirokai Oled**, **My Light Pirokai**, **My Atom One Light**, **My Light 2026 Dimmed**, **My Light+**, or **My Light 2026**
 
 To make it the dark theme when the OS is in dark mode, set **Preferences: Color Theme** preferred dark, or in `settings.json`:
 
@@ -119,7 +124,7 @@ For the light theme when the OS is in light mode:
 
 From this `cursor-themes` directory, run the same `cp -R` commands as above, then reload.
 
-**My Dark 2026** includes a local copy of Dark 2026 Green’s syntax file (`themes/dark-2026-green-base.json`). **My One Dark 2026** includes a local copy of One Dark 2026 Pro (`themes/one-dark-2026-pro-base.json`). **My Dark Monokai** includes a local copy of Dark 2026 Monokai (`themes/dark-2026-monokai-base.json`). **My Dark Cursor Theme** includes a local copy of Cursor Dark (`themes/cursor-dark-base.json`). **My Dark Pirokai** is Beach Sunset syntax, terminal text, buttons, and yellow tags, with Cursor Dark editor/panel walls and Dark+ borders (`themes/beach-sunset-base.json`). **My Pirokai Oled** keeps pitch-black window colors, uses Dark+ borders, and swaps in Monokai Pirokai Beach Sunset code colors (`themes/cursor-dark-colors.json`). **My Light Pirokai** uses those same code roles with the bright colors darkened, Quiet Light walls, and the My Light+ status bar (`themes/pirokai-light-syntax.json`). **My Atom One Light** includes a local copy of Atom One Light’s code colors (`themes/one-light-base.json`) and paints the window with Quiet Light, keeping the My Light+ status bar. **My Light 2026 Dimmed** and **My Light+** use that same Quiet Light window and status bar, with their own code colors. **My Light 2026** is unchanged. **My Light 2026 Dimmed** and **My Light 2026** include Dimmed Light 2026 syntax. **My Light+** includes Light+ syntax. You do not need those marketplace extensions installed, as long as those base files are present.
+**My Dark 2026** includes a local copy of Dark 2026 Green’s syntax file (`themes/dark-2026-green-base.json`). **My One Dark 2026** includes a local copy of One Dark 2026 Pro (`themes/one-dark-2026-pro-base.json`). **My Dark Monokai** includes a local copy of Dark 2026 Monokai (`themes/dark-2026-monokai-base.json`). **My Cursor Dark Legacy** preserves the older Cursor Dark snapshot (`themes/cursor-dark-base.json`). **Cursor Dark Oled** includes a local copy of today’s Cursor Dark (`themes/cursor-dark-current-base.json`) and replaces its main surfaces with pitch black. **My Dark Pirokai** is Beach Sunset syntax, terminal text, buttons, and yellow tags, with Cursor Dark editor/panel walls and Dark+ borders (`themes/beach-sunset-base.json`). **My Pirokai Oled** keeps pitch-black window colors, uses Dark+ borders, and swaps in Monokai Pirokai Beach Sunset code colors (`themes/cursor-dark-colors.json`). **My Light Pirokai** uses those same code roles with the bright colors darkened, Quiet Light walls, and the My Light+ status bar (`themes/pirokai-light-syntax.json`). **My Atom One Light** includes a local copy of Atom One Light’s code colors (`themes/one-light-base.json`) and paints the window with Quiet Light, keeping the My Light+ status bar. **My Light 2026 Dimmed** and **My Light+** use that same Quiet Light window and status bar, with their own code colors. **My Light 2026** is unchanged. **My Light 2026 Dimmed** and **My Light 2026** include Dimmed Light 2026 syntax. **My Light+** includes Light+ syntax. You do not need those marketplace extensions installed, as long as those base files are present.
 
 ## Layout
 
@@ -145,6 +150,10 @@ cursor-themes/
     package.json
     themes/My Dark Cursor Theme-color-theme.json
     themes/cursor-dark-base.json
+  defron.cursor-dark-oled-1.0.0/
+    package.json
+    themes/Cursor Dark Oled-color-theme.json
+    themes/cursor-dark-current-base.json
   defron.my-dark-pirokai-1.0.0/
     package.json
     themes/My Dark Pirokai-color-theme.json
