@@ -1,0 +1,22 @@
+{
+	"name": "cursor-dark-classic-oled",
+	"displayName": "Cursor Dark Classic Oled",
+	"description": "Cursor Dark Classic syntax and colors with pitch-black OLED backgrounds.",
+	"publisher": "defron",
+	"version": "1.0.0",
+	"engines": {
+		"vscode": "^1.40.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Cursor Dark Classic Oled",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Cursor Dark Classic Oled-color-theme.json"
+			}
+		]
+	}
+}
