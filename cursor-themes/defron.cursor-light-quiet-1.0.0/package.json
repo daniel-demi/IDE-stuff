@@ -1,0 +1,22 @@
+{
+	"name": "cursor-light-quiet",
+	"displayName": "Cursor Light Quiet",
+	"description": "Grok Build Light syntax with Quiet Light backgrounds.",
+	"publisher": "defron",
+	"version": "1.0.0",
+	"engines": {
+		"vscode": "^1.40.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Cursor Light Quiet",
+				"uiTheme": "vs",
+				"path": "./themes/Cursor Light Quiet-color-theme.json"
+			}
+		]
+	}
+}
