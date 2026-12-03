@@ -1,6 +1,6 @@
 {
 	"name": "my-one-dark-2026",
-	"displayName": "My One Dark 2026",
+	"displayName": "One Dark 2026 OLED",
 	"description": "Clone of One Dark 2026 Pro with pitch-black chrome, My Dark+ Black status bar and cursor, and AdaLabs-style splits.",
 	"publisher": "defron",
 	"version": "1.0.0",
@@ -13,7 +13,7 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "My One Dark 2026",
+				"label": "One Dark 2026 OLED",
 				"uiTheme": "vs-dark",
 				"path": "./themes/My One Dark 2026-color-theme.json"
 			}

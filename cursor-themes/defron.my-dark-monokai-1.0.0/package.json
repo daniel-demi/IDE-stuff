@@ -1,6 +1,6 @@
 {
 	"name": "my-dark-monokai",
-	"displayName": "My Dark Monokai",
+	"displayName": "Dark Monokai OLED",
 	"description": "Dark 2026 Monokai syntax with pitch-black chrome, My Dark+ Black status bar and cursor, and AdaLabs-style splits.",
 	"publisher": "defron",
 	"version": "1.0.0",
@@ -13,7 +13,7 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "My Dark Monokai",
+				"label": "Dark Monokai OLED",
 				"uiTheme": "vs-dark",
 				"path": "./themes/My Dark Monokai-color-theme.json"
 			}

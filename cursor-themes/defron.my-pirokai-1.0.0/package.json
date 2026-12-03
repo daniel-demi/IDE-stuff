@@ -1,6 +1,6 @@
 {
 	"name": "my-pirokai",
-	"displayName": "My Pirokai Oled",
+	"displayName": "Pirokai OLED",
 	"description": "Monokai Pirokai Beach Sunset syntax with pitch-black walls, caret, and borders.",
 	"publisher": "defron",
 	"version": "1.0.0",
@@ -13,7 +13,7 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "My Pirokai Oled",
+				"label": "Pirokai OLED",
 				"uiTheme": "vs-dark",
 				"path": "./themes/My Pirokai-color-theme.json"
 			}

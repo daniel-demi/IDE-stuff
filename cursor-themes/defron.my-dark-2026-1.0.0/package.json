@@ -1,6 +1,6 @@
 {
 	"name": "my-dark-2026",
-	"displayName": "My Dark 2026",
+	"displayName": "Dark 2026 OLED",
 	"description": "Clone of Dark 2026 Green with pitch-black chrome, My Dark+ Black status bar and cursor, and AdaLabs-style splits.",
 	"publisher": "defron",
 	"version": "1.0.0",
@@ -13,7 +13,7 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "My Dark 2026",
+				"label": "Dark 2026 OLED",
 				"uiTheme": "vs-dark",
 				"path": "./themes/My Dark 2026-color-theme.json"
 			}

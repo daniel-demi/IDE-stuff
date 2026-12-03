@@ -1,6 +1,6 @@
 {
 	"name": "my-dark-cursor-theme",
-	"displayName": "My Cursor Dark Legacy",
+	"displayName": "Cursor Dark Legacy OLED",
 	"description": "Legacy Cursor Dark snapshot with pitch-black walls and a green caret.",
 	"publisher": "defron",
 	"version": "1.0.0",
@@ -13,7 +13,7 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "My Cursor Dark Legacy",
+				"label": "Cursor Dark Legacy OLED",
 				"uiTheme": "vs-dark",
 				"path": "./themes/My Dark Cursor Theme-color-theme.json"
 			}
