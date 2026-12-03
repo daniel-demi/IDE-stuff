@@ -5,6 +5,8 @@
 	"semanticHighlighting": true,
 	"include": "./cursor-dark-current-base.json",
 	"colors": {
+		"editor.selectionBackground": "#264F78",
+		"editor.inactiveSelectionBackground": "#264F7880",
 		"activityBar.activeBorder": "#979797",
 		"activityBar.dropBorder": "#979797",
 		"activityBarTop.dropBorder": "#979797",

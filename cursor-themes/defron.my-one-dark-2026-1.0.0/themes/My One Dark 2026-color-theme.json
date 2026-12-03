@@ -4,6 +4,8 @@
 	"type": "dark",
 	"include": "./one-dark-2026-pro-base.json",
 	"colors": {
+		"editor.selectionBackground": "#264F78",
+		"editor.inactiveSelectionBackground": "#264F7880",
 		"activityBar.dropBorder": "#979797",
 		"activityBarTop.dropBorder": "#979797",
 		"commandCenter.activeBorder": "#979797",

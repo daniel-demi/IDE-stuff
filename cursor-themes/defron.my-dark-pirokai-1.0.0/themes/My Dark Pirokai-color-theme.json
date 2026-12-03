@@ -5,6 +5,8 @@
 	"semanticHighlighting": false,
 	"include": "./beach-sunset-base.json",
 	"colors": {
+		"editor.selectionBackground": "#264F78",
+		"editor.inactiveSelectionBackground": "#264F7880",
 		"activityBarTop.dropBorder": "#979797",
 		"agentsChatInput.border": "#979797",
 		"agentsNewSessionButton.border": "#979797",

@@ -3,6 +3,7 @@
 	"name": "Dark+ OLED",
 	"type": "dark",
 	"colors": {
+		"editor.selectionBackground": "#264F78",
 		"activityBar.dropBorder": "#979797",
 		"activityBarTop.dropBorder": "#979797",
 		"agentsChatInput.border": "#979797",
@@ -68,7 +69,7 @@
 		"dropdown.listBackground": "#000000",
 		"editor.background": "#000000",
 		"editor.foreground": "#f1f1f1",
-		"editor.inactiveSelectionBackground": "#3a3d41",
+		"editor.inactiveSelectionBackground": "#264F7880",
 		"editor.lineHighlightBackground": "#1C2E3E66",
 		"editor.lineHighlightBorder": "#00000000",
 		"editor.selectionHighlightBackground": "#add6ff26",

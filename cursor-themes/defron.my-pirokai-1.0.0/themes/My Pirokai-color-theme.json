@@ -5,6 +5,7 @@
 	"semanticHighlighting": false,
 	"include": "./cursor-dark-colors.json",
 	"colors": {
+		"editor.inactiveSelectionBackground": "#264F7880",
 		"activityBarTop.dropBorder": "#979797",
 		"commandCenter.activeBorder": "#979797",
 		"commandCenter.inactiveBorder": "#979797",
@@ -41,7 +42,7 @@
 		"dropdown.listBackground": "#000000",
 		"editor.background": "#000000",
 		"editor.foreground": "#f1f1f1",
-		"editor.selectionBackground": "#e7e7e744",
+		"editor.selectionBackground": "#264F78",
 		"editor.findMatchBorder": "#00000000",
 		"editor.findMatchHighlightBorder": "#00000000",
 		"editor.findRangeHighlightBorder": "#00000000",
