@@ -4,6 +4,7 @@
 	"type": "dark",
 	"include": "./cursor-dark-base.json",
 	"colors": {
+		"chat.requestBackground": "#242424",
 		"editor.selectionBackground": "#264F78",
 		"editor.inactiveSelectionBackground": "#264F7880",
 		"activityBar.activeBorder": "#979797",

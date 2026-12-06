@@ -5,6 +5,7 @@
 	"semanticHighlighting": false,
 	"include": "./cursor-dark-colors.json",
 	"colors": {
+		"chat.requestBackground": "#242424",
 		"editor.inactiveSelectionBackground": "#264F7880",
 		"activityBarTop.dropBorder": "#979797",
 		"commandCenter.activeBorder": "#979797",
